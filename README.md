@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🧾 PayrollCalculator: Java File-Based Payroll Processing Tool
 
 A file-driven Java application that reads employee data from a source file, calculates gross pay, and outputs structured payroll information to a destination file. This project demonstrates practical Java skills including file I/O, data parsing, and exception handling in a real-world payroll scenario.
@@ -79,12 +78,6 @@ If you find this project helpful and wish to support me, consider buying me a co
 
 [![Buy Me a Coffee](https://www.buymeacoffee.com/assets/img/custom_images/yellow_img.png)](https://www.buymeacoffee.com/nujabesploo)
 =======
- Tags & Stash Demo
-<<<<<<< HEAD
->>>>>>> fc8b9a5 (chore: initial README)
-=======
-feature line 1:
-<<<<<<< HEAD
 >>>>>>> a51b9c4 (feat: add feature line 1)
 =======
 feature line 2
