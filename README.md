@@ -84,4 +84,8 @@ If you find this project helpful and wish to support me, consider buying me a co
 >>>>>>> fc8b9a5 (chore: initial README)
 =======
 feature line 1:
+<<<<<<< HEAD
 >>>>>>> a51b9c4 (feat: add feature line 1)
+=======
+feature line 2
+>>>>>>> 8ae32db (feat: add feature line 2)
